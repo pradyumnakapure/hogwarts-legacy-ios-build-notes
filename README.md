@@ -2,7 +2,7 @@
 
 An unofficial guide to the locally built iOS configuration for **Hogwarts Legacy, Nintendo Switch version 1.0.5**. This page documents the options visible in the latest local IPA build. It is not an official Hogwarts Legacy, Warner Bros. Games, Nintendo, or NXNative release.
 
-> **The IPA and game files are not distributed in this repository.** The app package contains game-derived executable and graphics data. Use the upstream build project with a copy and keys you dumped from your own Switch. Never upload or send game dumps, keys, saves, or extracted game files.
+
 
 ## App options
 
