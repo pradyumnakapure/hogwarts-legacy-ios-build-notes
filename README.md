@@ -1,6 +1,8 @@
 # Hogwarts Legacy on iPhone — Build Notes
 
-An unofficial guide to the locally built iOS configuration for **Hogwarts Legacy, Nintendo Switch version 1.0.5**. This page documents the options visible in the latest local IPA build. It is not an official Hogwarts Legacy, Warner Bros. Games, Nintendo, or NXNative release.
+For full information and upcoming updates, game files [join my Telegram channel](https://t.me/iloadersupport).
+
+An unofficial guide to the locally built iOS configuration for **Hogwarts Legacy, Nintendo Switch version 1.0.5**. This page documents the options visible in the latest local IPA build. It is not an official Hogwarts Legacy, Warner Bros. Games, Nintendo, or NXNative release. connect on telegram for game data.
 
 
 
